@@ -137,26 +137,38 @@
   calm.addEventListener('change', function (e) { if (e.matches) clearDrift(); else onScroll(); });
 
   /* ── 3b · the fog follows your hand through it, late ──
-     Two lerps at different rates: the near plate on the hero catches up in
-     about a second, the page-wide veil takes three or four. Neither ever
-     arrives where the cursor actually is, which is the point. */
+     One lerp, one masked layer. It never arrives where the cursor actually is,
+     which is the point — but it catches up quickly enough that you can push a
+     hole in the weather and read what is underneath. */
 
   var fine = window.matchMedia('(hover: hover) and (pointer: fine)');
-  var tx = 50, ty = 45, px = 50, py = 45, vx = 50, vy = 45;
+  var tx = 50, ty = 45, px = 50, py = 45;
   var fogRunning = false, fogIdle = 0;
 
-  function fogFrame() {
-    px += (tx - px) * 0.055;
-    py += (ty - py) * 0.055;
-    vx += (tx - vx) * 0.018;
-    vy += (ty - vy) * 0.018;
-    root.style.setProperty('--px', px.toFixed(2) + '%');
-    root.style.setProperty('--py', py.toFixed(2) + '%');
-    root.style.setProperty('--vx', vx.toFixed(2) + '%');
-    root.style.setProperty('--vy', vy.toFixed(2) + '%');
+  // Publishing a new mask position forces the browser to re-raster the whole
+  // fog plate. Quantising to half a percent, and writing only when that number
+  // actually moves, cuts the number of re-rasters by roughly half without any
+  // visible difference — the layer is a soft cloud, not a cursor.
+  var lastPx = -1, lastPy = -1, lastWrite = 0;
+  var MASK_HZ = 50;   // ms between mask writes — 20 per second
 
-    var settled = Math.abs(tx - vx) < 0.15 && Math.abs(ty - vy) < 0.15;
-    if (settled && ++fogIdle > 30) { fogRunning = false; return; }
+  function fogFrame(now) {
+    px += (tx - px) * 0.075;
+    py += (ty - py) * 0.075;
+
+    // The lerp runs every frame; the mask is only rewritten twenty times a
+    // second. On a layer this soft and this slow you cannot see the difference,
+    // and it is two thirds fewer full re-rasters of a viewport-sized plate.
+    if ((now || 0) - lastWrite >= MASK_HZ) {
+      lastWrite = now || 0;
+      var qx = Math.round(px * 2) / 2;
+      var qy = Math.round(py * 2) / 2;
+      if (qx !== lastPx) { root.style.setProperty('--px', qx + '%'); lastPx = qx; }
+      if (qy !== lastPy) { root.style.setProperty('--py', qy + '%'); lastPy = qy; }
+    }
+
+    var settled = Math.abs(tx - px) < 0.3 && Math.abs(ty - py) < 0.3;
+    if (settled && ++fogIdle > 20) { fogRunning = false; return; }
     if (!settled) fogIdle = 0;
     window.requestAnimationFrame(fogFrame);
   }
