@@ -1,0 +1,13 @@
+{
+  "name": "mosswood-retreat",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Landing page for a private retreat in the Appalachian mountains.",
+  "scripts": {
+    "start": "node tools/serve.js",
+    "images": "node tools/resample.js"
+  },
+  "devDependencies": {
+    "sharp": "^0.34.0"
+  }
+}

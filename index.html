@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mosswood Retreat — Appalachian Mountains</title>
+<meta name="description" content="A private retreat hidden deep within the Appalachian wilderness. Three cabins, one creek, no road past the gate.">
+<meta name="theme-color" content="#0B0D0B">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..900,0..100,0..1&family=Spectral:wght@300;400;500&family=Space+Mono:wght@400&display=swap">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+
+<a class="skip" href="#hero-title">Skip to content</a>
+
+<!-- ─── header · N9 edge-aligned · no bar, sits on the photograph ─── -->
+<header class="topbar" data-nav>
+  <div class="topbar__mark">
+    <a class="wordmark" href="#top">
+      <span class="wordmark__a">Mosswood</span>
+      <span class="wordmark__b">Retreat</span>
+    </a>
+    <p class="topbar__coords num">36.1042&deg; N &nbsp;&middot;&nbsp; 84.2617&deg; W</p>
+  </div>
+
+  <div class="topbar__right">
+    <nav class="topbar__nav" aria-label="Primary">
+      <a href="#stay">Stay</a>
+      <a href="#land">The Land</a>
+      <a href="#experience">Experience</a>
+      <a href="#stories">Stories</a>
+    </nav>
+    <button class="sound" type="button" aria-pressed="false" aria-label="Sound off" data-sound>
+      <span class="sound__bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <span class="sound__label" data-sound-label>Sound off</span>
+    </button>
+    <a class="topbar__cta" href="#reserve">Book your stay</a>
+    <button class="topbar__menu" type="button" aria-expanded="false" aria-controls="sheet" data-sheet-toggle>
+      <span data-sheet-label>Menu</span>
+    </button>
+  </div>
+</header>
+
+<div class="sheet" id="sheet" hidden data-sheet>
+  <nav class="sheet__nav" aria-label="Primary, mobile">
+    <a href="#stay">Stay</a>
+    <a href="#land">The Land</a>
+    <a href="#experience">Experience</a>
+    <a href="#stories">Stories</a>
+    <a href="#reserve" class="sheet__cta">Book your stay</a>
+  </nav>
+  <p class="sheet__coords">36.1042° N &nbsp; 84.2617° W</p>
+</div>
+
+<!-- ─── hero ─── -->
+<section class="hero" data-hero>
+  <div class="hero__plate">
+    <video class="hero__img" data-hero-img autoplay muted loop playsinline preload="auto"
+           aria-label="Late evening in the Appalachian forest, fog moving between the trees.">
+      <source src="images/hero.mp4" type="video/mp4">
+    </video>
+    <div class="fog fog--near" data-hero-mist aria-hidden="true"></div>
+    <div class="fog fog--far" data-hero-mist-b aria-hidden="true"></div>
+  </div>
+
+  <div class="hero__body" data-hero-body>
+    <p class="overline">Mosswood Retreat</p>
+    <h1 class="hero__title" id="hero-title">Get&nbsp;lost.<br>On&nbsp;purpose.</h1>
+    <p class="hero__lede">A private retreat hidden deep within the Appalachian wilderness.</p>
+    <a class="link link--lg" href="#stay">Enter the retreat <span class="link__arrow" aria-hidden="true">→</span></a>
+  </div>
+
+  <p class="hero__place" data-hero-body>Appalachian Mountains<span class="hero__place-b"> &middot; Tennessee</span></p>
+</section>
+
+<!-- ─── intro ─── -->
+<section class="intro">
+  <h2 class="intro__title" data-reveal>There are places<br>that ask you<br>to slow down.</h2>
+  <p class="intro__body" data-reveal>Far beyond the roads, beneath the canopy of the Appalachian mountains, there is a place where the nights are quiet and the forest feels older than you.</p>
+</section>
+
+<!-- ─── folklore ─── -->
+<section class="folklore">
+  <div class="folklore__head">
+    <h2 class="title" data-reveal>The forest<br>remembers.</h2>
+    <div class="folklore__text" data-reveal>
+      <p>People around here have stories.</p>
+      <p>Some say they are only stories.</p>
+      <p>Others won’t walk these woods after dark.</p>
+    </div>
+  </div>
+
+  <figure class="folklore__figure" data-parallax data-plate data-note="The old logging road · past the second gate">
+        <img src="images/forest-road.jpg" alt="A trail dropping away into standing fog. The far end of it cannot be read." width="1470" height="980" loading="lazy" decoding="async">
+    <figcaption class="caption">The old logging road, past the second gate. Nobody grades it anymore.</figcaption>
+  </figure>
+</section>
+
+<!-- ─── the cabins ─── -->
+<section class="cabins" id="stay">
+  <figure class="cabins__hero" data-parallax data-plate data-note="The porch · four in the afternoon, no sun">
+        <img src="images/cabin-night.jpg" alt="A dark timber cabin with a deep porch, standing alone in the trees." width="1472" height="1104" loading="lazy" decoding="async">
+  </figure>
+
+  <div class="cabins__intro">
+    <h2 class="title title--warm" data-reveal>Come closer.</h2>
+    <p class="lede" data-reveal>Three cabins, set far enough apart that you will not hear each other. Wood heat, deep tubs, cast iron on the stove, and a porch that faces nothing but trees.</p>
+  </div>
+
+  <ol class="cabins__list">
+    <li class="cabin cabin--a" data-cabin="The Pines">
+      <figure class="cabin__figure" data-parallax data-plate data-note="The Pines · 1,240 ft · reached on foot">
+        <img src="images/pines.jpg" alt="The Pines — fog coming up through spruce on a cut bank." width="1920" height="1250" loading="lazy" decoding="async">
+      </figure>
+      <div class="cabin__meta">
+        <h3 class="cabin__name">The Pines</h3>
+        <p class="cabin__spec"><span>Sleeps 2</span><span>Wood stove</span><span>No road access</span></p>
+        <p class="cabin__note">Lowest of the three, and the darkest at night. The pines close over the roof entirely by August.</p>
+        <a class="link" href="#reserve" data-pick-cabin>Check dates <span class="link__arrow" aria-hidden="true">→</span></a>
+      </div>
+    </li>
+
+    <li class="cabin cabin--b" data-cabin="The Ridge">
+      <figure class="cabin__figure" data-parallax data-plate data-note="The Ridge · 1,940 ft · above the fog most mornings">
+        <img src="images/ridge.jpg" alt="The Ridge — a valley of standing timber with cloud sitting on the rock above it." width="1440" height="960" loading="lazy" decoding="async">
+      </figure>
+      <div class="cabin__meta">
+        <h3 class="cabin__name">The Ridge</h3>
+        <p class="cabin__spec"><span>Sleeps 4</span><span>Open hearth</span><span>1,940 ft</span></p>
+        <p class="cabin__note">Above the fog most mornings. On clear nights you can watch the whole valley go dark, one hollow at a time.</p>
+        <a class="link" href="#reserve" data-pick-cabin>Check dates <span class="link__arrow" aria-hidden="true">→</span></a>
+      </div>
+    </li>
+
+    <li class="cabin cabin--c" data-cabin="The Creek House">
+      <figure class="cabin__figure" data-parallax data-plate data-note="The Creek House · built over the water, 1961">
+        <img src="images/creek.jpg" alt="The Creek House — dark water moving over stone in a wet ravine." width="1364" height="1364" loading="lazy" decoding="async">
+      </figure>
+      <div class="cabin__meta">
+        <h3 class="cabin__name">The Creek House</h3>
+        <p class="cabin__spec"><span>Sleeps 2</span><span>Cedar tub</span><span>On the water</span></p>
+        <p class="cabin__note">Built over the water in 1961 and rebuilt twice since. You will not sleep through the first storm here, and you will not mind.</p>
+        <a class="link" href="#reserve" data-pick-cabin>Check dates <span class="link__arrow" aria-hidden="true">→</span></a>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<!-- ─── night ─── -->
+<section class="night">
+  <figure class="night__figure" data-parallax>
+    <img src="images/night-forest.jpg" alt="Moon low over a dark ridge; one small light far out in the valley." width="1472" height="980" loading="lazy" decoding="async">
+  </figure>
+  <div class="night__body">
+    <h2 class="title" data-reveal>When the sun<br>goes down.</h2>
+    <p class="night__lines" data-reveal>
+      <span>No city lights.</span>
+      <span>No traffic.</span>
+      <span>No notifications.</span>
+      <span class="night__last">Just the forest.</span>
+    </p>
+  </div>
+</section>
+
+<!-- ─── experience · a day, not a feature list ─── -->
+<section class="day" id="experience">
+  <h2 class="day__title" data-reveal>One day here,<br>start to finish.</h2>
+
+  <ol class="day__list">
+    <li class="moment moment--a">
+      <figure class="moment__figure" data-parallax data-plate data-note="6:12 AM · eleven miles, marked in old paint">
+        <img src="images/trail.jpg" alt="A routed wooden Appalachian Trail marker, gone soft with weather, standing in fog." width="1472" height="1962" loading="lazy" decoding="async">
+      </figure>
+      <div class="moment__meta">
+        <p class="moment__time">6:12 AM</p>
+        <h3 class="moment__name">The trail</h3>
+        <p class="moment__note">Eleven miles of it, marked in old paint. The first two are uphill and cold enough to hurt.</p>
+      </div>
+    </li>
+
+    <li class="moment moment--b">
+      <figure class="moment__figure" data-parallax data-plate data-note="11:48 AM · high after rain">
+        <img src="images/valley-river.jpg" alt="A river running fast below a ridge the cloud has taken." width="1472" height="1962" loading="lazy" decoding="async">
+      </figure>
+      <div class="moment__meta">
+        <p class="moment__time">11:48 AM</p>
+        <h3 class="moment__name">The river</h3>
+        <p class="moment__note">Brook trout, mostly. Nobody minds if you only sit on the rock and put your feet in.</p>
+      </div>
+    </li>
+
+    <li class="moment moment--c">
+      <figure class="moment__figure" data-parallax data-plate data-note="7:36 PM · split oak, stacked under every porch">
+        <img src="images/fire.jpg" alt="A small fire burning in a clearing of pines at dusk." width="994" height="1500" loading="lazy" decoding="async">
+      </figure>
+      <div class="moment__meta">
+        <p class="moment__time">7:36 PM</p>
+        <h3 class="moment__name">The fire</h3>
+        <p class="moment__note">Split oak is stacked under every porch. It burns slow, it burns warm, and it is the only light you will need.</p>
+      </div>
+    </li>
+
+    <li class="moment moment--d">
+      <figure class="moment__figure" data-parallax data-plate data-note="11:54 PM · nothing behind the third tree">
+        <img src="images/deep-forest.jpg" alt="Wet undergrowth and black trunks. Nothing behind the third tree is legible." width="1470" height="980" loading="lazy" decoding="async">
+      </figure>
+      <div class="moment__meta">
+        <p class="moment__time">11:54 PM</p>
+        <h3 class="moment__name">The forest</h3>
+        <p class="moment__note">Whatever you hear at this hour, it was here first. Leave the porch light off and listen to it anyway.</p>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<!-- ─── the land · hand-drawn survey ─── -->
+<section class="land" id="land">
+  <div class="land__head">
+    <h2 class="title" data-reveal>The land.</h2>
+    <p class="land__note" data-reveal>Four hundred and ten acres, held in one piece since 1948. The survey below is redrawn from the original sheet. Contours run at forty-foot intervals, and the trail has moved twice since it was inked.</p>
+  </div>
+
+  <figure class="map" data-reveal>
+    <svg class="map__svg" viewBox="0 0 1200 720" role="img" aria-label="Survey map of the Mosswood property: two ridges in contour, the creek running north-east to south-west, the trail, and five marked points — cabins, creek, lookout, trail, and the fire tower.">
+      <g class="topo" fill="none">
+        <path class="topo__line topo__line--high" d="M546,340C547,345 538,350 533,355C528,359 519,362 514,365C510,369 509,374 504,376C499,379 490,379 484,381C479,382 476,386 471,387C466,389 460,388 454,391C449,393 445,399 439,400C434,400 427,395 422,394C416,392 412,390 406,390C399,391 390,396 381,397C373,398 363,397 356,395C349,393 340,390 339,384C337,379 346,370 347,365C348,360 344,356 346,352C347,348 354,344 357,340C360,336 364,334 364,331C364,327 360,323 358,319C356,314 352,307 353,302C353,297 355,290 360,288C366,286 379,290 386,288C392,287 395,281 400,279C406,276 413,274 420,273C426,272 434,271 441,272C447,274 453,279 458,283C463,286 467,290 471,293C475,296 481,297 483,301C485,304 479,311 482,314C485,317 494,317 501,319C508,321 517,323 525,326C533,330 545,335 546,340Z"/>
+        <path class="topo__line topo__line--high" d="M622,340C621,348 601,356 592,363C583,370 574,375 567,381C560,387 559,395 551,399C543,403 527,402 518,406C509,409 505,415 497,418C490,422 480,423 472,426C463,429 455,439 445,439C436,439 426,428 416,426C407,425 400,426 387,428C375,430 357,440 343,441C330,442 315,438 305,433C295,428 287,419 286,410C285,401 298,388 299,379C301,371 293,366 295,359C298,353 312,346 315,340C319,334 319,330 317,324C315,317 305,310 301,301C298,293 294,282 296,275C299,267 307,259 317,256C328,253 347,259 358,256C368,252 370,240 380,236C389,231 401,229 413,228C424,228 437,228 447,231C457,235 466,243 474,249C482,254 489,258 496,263C503,268 510,272 514,278C517,283 509,294 517,298C525,302 545,298 559,301C573,304 589,309 600,316C610,322 623,332 622,340Z"/>
+        <path class="topo__line" d="M691,340C686,351 656,361 644,371C632,380 627,388 619,396C611,405 607,415 595,421C584,426 562,425 550,430C538,435 535,445 525,451C515,456 502,459 489,463C477,467 464,476 451,475C438,474 426,459 411,459C397,458 384,467 366,472C348,477 320,489 302,489C284,488 267,479 257,469C246,460 240,446 240,433C240,420 255,403 256,392C258,381 246,375 249,366C252,357 273,348 275,340C278,332 269,326 263,316C256,306 240,294 236,282C233,271 233,256 240,247C247,238 264,231 278,227C293,223 316,229 329,222C342,216 344,195 357,189C370,183 390,184 406,185C422,186 439,188 453,193C467,199 478,210 489,217C501,224 511,229 520,235C529,242 536,249 542,256C548,264 542,274 557,278C571,282 609,276 629,280C649,285 668,295 678,305C689,314 697,329 691,340Z"/>
+        <path class="topo__line" d="M752,340C741,354 706,366 693,378C679,390 680,402 671,412C662,423 651,434 637,441C622,448 596,446 582,454C569,461 567,478 555,485C542,493 523,495 507,499C490,503 473,510 456,509C440,508 425,492 406,494C387,497 365,517 341,524C317,531 281,542 260,538C239,534 224,515 214,501C204,487 200,468 200,452C200,436 215,417 216,404C217,391 203,383 205,372C208,361 234,351 233,340C232,329 210,320 199,307C188,294 169,276 167,261C165,247 175,232 187,221C200,211 224,206 242,200C261,194 282,196 298,186C313,176 317,148 334,141C351,134 379,142 400,145C420,148 441,152 458,159C476,166 490,179 504,187C518,196 531,201 542,209C553,217 559,228 570,236C580,243 582,251 605,254C629,258 684,250 709,256C735,263 749,280 756,293C763,307 762,326 752,340Z"/>
+        <path class="topo__line" d="M804,340C790,357 754,370 740,384C727,399 734,415 723,428C713,440 693,451 675,460C658,468 631,469 616,479C601,489 601,512 586,522C571,531 544,530 523,533C503,537 482,541 462,542C441,542 424,529 399,536C374,543 342,575 313,583C283,591 243,593 220,584C198,575 188,547 179,527C170,508 166,488 165,469C165,450 179,430 178,415C178,400 163,391 164,378C165,365 192,354 185,340C179,326 138,313 123,296C108,280 94,257 97,240C100,224 122,210 140,198C158,187 186,182 207,173C227,164 245,159 263,145C280,132 289,99 310,93C332,87 369,105 394,110C420,116 443,119 463,127C484,135 501,150 517,159C534,169 549,176 563,185C577,194 583,206 601,213C618,219 634,222 666,225C699,228 770,221 796,230C823,240 824,265 825,284C826,302 818,323 804,340Z"/>
+        <path class="topo__line" d="M850,340C834,359 802,374 789,391C777,409 788,429 775,443C762,458 732,467 712,478C691,488 668,493 653,506C637,520 637,549 618,558C599,568 564,561 538,564C513,567 492,573 467,576C442,580 422,576 391,587C361,599 316,639 282,646C248,652 208,640 186,624C164,608 159,572 150,549C142,525 135,505 134,485C132,464 144,443 142,426C140,409 124,398 122,384C120,370 141,357 127,340C114,323 55,304 39,284C23,264 21,238 31,221C41,203 75,191 98,178C121,165 147,157 168,145C189,132 204,117 224,101C244,85 261,51 289,48C316,45 360,73 390,81C419,89 445,88 468,97C491,106 511,122 530,133C549,144 565,153 583,161C601,170 612,181 638,185C664,190 699,186 740,189C781,192 860,190 884,204C907,219 889,253 883,275C877,298 865,321 850,340Z"/>
+        <path class="topo__line" d="M894,340C879,362 852,379 841,399C829,418 839,442 824,458C808,474 769,482 747,495C726,508 709,520 693,536C676,552 671,584 648,594C625,603 581,589 552,593C523,597 502,607 473,616C445,626 419,632 382,648C345,663 289,707 252,708C215,709 180,679 159,656C138,632 136,592 127,566C118,540 107,521 103,499C100,478 111,455 107,437C102,419 84,407 76,391C68,374 78,360 57,340C36,320 -37,294 -51,271C-64,249 -44,223 -25,204C-7,185 34,174 59,159C84,144 104,129 124,112C145,94 160,71 184,54C208,37 236,9 270,9C304,10 352,47 386,57C419,66 447,59 473,68C499,76 520,97 542,109C564,120 581,129 605,136C629,143 648,148 684,150C721,152 777,143 823,148C870,153 946,160 964,180C981,201 939,242 928,269C916,296 908,318 894,340Z"/>
+        <path class="topo__line" d="M940,340C928,364 905,384 893,406C881,428 888,454 870,471C851,489 807,497 784,513C762,529 754,549 736,568C718,587 704,618 676,626C648,635 598,614 566,621C533,627 513,650 481,665C448,681 414,699 371,716C329,732 263,771 225,764C186,758 160,708 140,677C120,647 118,608 107,581C96,554 79,536 73,514C67,492 79,467 71,447C62,428 38,416 22,398C6,380 1,363 -26,340C-53,317 -131,284 -138,259C-146,234 -98,210 -72,190C-46,170 -6,158 18,139C42,120 53,97 74,75C95,53 114,24 145,8C175,-8 215,-27 255,-22C295,-17 345,25 382,35C419,45 449,30 477,39C506,47 527,75 553,86C578,97 599,103 631,106C662,110 696,107 743,107C789,106 864,96 912,105C960,114 1022,134 1030,161C1038,187 977,234 962,264C947,294 951,316 940,340Z"/>
+        <path class="topo__line" d="M991,340C984,366 958,389 945,414C932,438 933,465 913,484C892,504 846,513 824,533C802,552 801,581 781,602C760,622 734,647 701,655C668,664 616,640 581,652C546,664 527,703 490,726C454,748 408,773 360,787C312,801 241,826 203,810C164,794 148,726 129,691C109,655 101,623 87,596C72,569 52,552 43,529C34,506 47,479 33,459C18,439 -18,427 -43,408C-69,388 -90,367 -119,340C-148,313 -219,274 -218,248C-216,221 -141,201 -109,179C-78,157 -50,140 -29,116C-8,92 -4,58 19,33C42,8 71,-21 109,-34C146,-47 199,-53 244,-45C289,-37 339,5 379,14C419,24 451,2 482,10C512,18 534,54 564,63C594,73 622,70 663,68C705,67 756,56 812,55C868,54 954,47 999,62C1043,78 1081,113 1079,146C1078,179 1005,228 990,260C975,292 999,314 991,340Z"/>
+        <path class="topo__line topo__line--high" d="M963,470C962,473 959,475 958,478C956,481 957,484 955,486C953,488 948,489 945,491C943,493 942,496 940,498C938,500 936,504 933,505C930,507 924,504 921,505C917,505 914,508 911,510C907,512 903,514 898,516C894,518 886,523 882,522C877,522 874,516 872,512C869,508 869,503 868,500C867,497 865,494 864,492C863,489 865,486 864,483C863,481 860,479 859,477C857,475 857,473 854,470C851,467 842,463 841,460C840,457 845,454 847,451C850,449 855,447 858,445C861,443 862,440 865,437C867,435 869,431 873,429C876,427 880,425 885,425C889,425 895,431 900,432C904,433 907,432 910,433C914,434 916,437 919,438C922,440 924,441 928,441C931,442 935,442 940,442C945,442 954,440 959,441C965,442 972,445 974,448C975,451 968,457 966,461C965,464 965,467 963,470Z"/>
+        <path class="topo__line topo__line--high" d="M1006,470C1005,475 1000,480 998,484C995,489 995,494 992,498C988,502 980,504 976,508C972,512 972,517 969,521C965,525 960,530 954,531C948,533 939,528 932,531C926,534 923,542 916,547C909,551 901,556 892,558C884,561 871,565 864,561C857,558 855,544 852,537C848,530 846,525 844,520C841,514 837,511 836,507C834,502 836,497 833,493C830,489 823,487 819,483C814,479 809,475 804,470C799,465 787,457 788,452C789,447 803,443 809,439C814,434 818,431 822,426C826,421 826,414 830,410C834,405 840,399 847,397C854,395 864,394 872,396C880,397 889,405 896,407C903,409 909,404 914,406C920,407 923,414 929,416C935,418 940,417 948,416C955,416 965,413 975,413C986,413 1001,412 1008,415C1016,419 1022,426 1021,432C1020,439 1007,448 1005,455C1002,461 1007,465 1006,470Z"/>
+        <path class="topo__line" d="M1050,470C1049,477 1040,484 1036,490C1032,497 1031,504 1027,509C1022,515 1013,519 1009,525C1004,531 1004,540 998,545C992,550 981,553 973,555C964,558 954,555 946,561C937,567 933,584 923,591C913,598 898,602 886,603C874,603 858,601 850,594C842,586 841,566 836,557C831,547 825,544 821,538C816,532 812,527 808,521C805,515 807,509 800,504C794,499 779,496 770,491C762,485 754,478 749,470C744,462 735,451 739,444C744,437 767,434 774,428C781,421 778,413 782,405C785,397 786,386 794,380C801,374 813,370 824,368C835,367 850,369 861,372C872,374 883,382 893,384C902,385 910,378 918,380C926,382 930,392 939,393C948,394 960,387 973,384C986,382 1004,378 1018,379C1032,380 1050,383 1057,390C1063,397 1061,410 1059,420C1056,430 1041,441 1040,449C1038,457 1051,463 1050,470Z"/>
+        <path class="topo__line" d="M1095,470C1094,479 1076,487 1071,496C1065,504 1067,513 1063,521C1058,529 1049,535 1043,543C1037,551 1035,562 1027,568C1018,574 1002,574 992,579C981,584 973,589 963,599C952,610 944,635 930,642C916,649 895,646 880,642C865,637 849,628 840,617C830,605 831,583 824,573C817,563 804,563 797,557C790,551 787,542 781,535C775,529 772,523 761,517C749,511 724,507 713,500C702,492 696,480 694,470C692,460 691,447 699,438C706,429 732,426 738,416C744,406 731,391 735,380C738,369 747,358 759,352C770,346 790,345 806,345C822,345 838,349 852,352C866,354 878,360 889,360C901,361 911,354 922,355C932,356 938,367 952,366C966,364 987,348 1005,344C1024,340 1048,338 1063,342C1078,347 1092,357 1096,369C1100,380 1091,399 1087,411C1084,423 1075,434 1077,443C1078,453 1096,461 1095,470Z"/>
+        <path class="topo__line" d="M1137,470C1134,481 1109,490 1103,501C1097,511 1106,524 1102,534C1097,544 1086,552 1078,561C1070,571 1064,582 1053,590C1043,597 1025,597 1014,607C1002,616 997,633 984,647C971,662 955,689 937,693C919,696 894,679 876,669C859,659 843,646 833,632C822,619 821,598 811,589C801,580 783,583 773,577C763,570 762,558 752,551C742,543 728,540 711,533C694,526 662,520 651,509C640,499 644,483 646,470C648,457 655,444 663,433C671,421 691,415 695,402C698,389 678,365 684,353C690,341 712,333 730,329C748,325 773,327 792,328C811,329 828,331 844,333C859,334 872,337 886,336C899,335 912,329 926,328C939,326 948,334 968,329C988,323 1021,299 1044,295C1066,292 1090,300 1104,310C1117,319 1123,338 1125,354C1126,369 1114,389 1113,403C1112,417 1114,426 1118,437C1123,448 1140,459 1137,470Z"/>
+        <path class="topo__line" d="M1174,470C1169,483 1141,493 1136,506C1131,519 1148,535 1144,547C1140,560 1121,568 1111,579C1100,589 1092,601 1081,612C1069,623 1054,628 1042,643C1030,658 1025,687 1009,702C992,718 966,737 943,734C921,731 893,699 874,684C855,670 840,658 827,645C814,633 809,616 796,608C782,600 760,604 747,598C734,591 733,577 717,569C701,562 672,561 651,552C631,544 600,532 592,518C585,505 603,485 609,470C614,455 619,441 625,427C630,412 640,401 642,385C643,368 624,339 635,327C647,316 687,316 711,314C736,311 761,314 781,314C802,314 818,313 835,312C851,312 866,313 882,310C898,307 912,300 930,295C948,290 964,289 990,281C1015,273 1060,244 1084,245C1107,246 1123,269 1133,286C1143,302 1143,326 1144,343C1146,361 1139,379 1142,393C1145,408 1159,417 1164,430C1169,443 1179,457 1174,470Z"/>
+      </g>
+      <path class="map__creek" d="M1160,90C1146,104 1104,159 1076,175C1048,191 1020,186 992,185C964,185 936,164 908,170C880,176 852,196 824,221C796,246 768,295 740,320C712,345 684,364 656,369C628,375 600,354 572,353C544,352 516,349 488,365C460,381 432,423 404,452C376,480 348,520 320,536C292,551 264,545 236,544C208,543 180,523 152,529C124,536 82,573 68,582" fill="none"/>
+      <path class="map__trail" d="M60,640C72,622 109,560 134,532C159,504 183,481 208,473C233,466 257,473 282,488C307,504 331,536 356,565C381,594 405,635 430,661C455,688 479,715 504,725C529,734 553,733 578,719C603,705 627,675 652,643C677,611 701,565 726,530C751,494 775,454 800,431C825,408 849,392 874,391C899,391 923,406 948,426C973,446 997,483 1022,513C1047,543 1071,582 1096,605C1121,629 1158,644 1170,652" fill="none"/>
+
+      <g class="map__marks">
+        <g class="mark" transform="translate(430,330)" tabindex="0" role="img" aria-label="CABINS. three, 1,240–1,940 ft"><rect class="mark__hit" x="-16" y="-16" width="150" height="42"/><rect class="map__tick" x="-4" y="-4" width="8" height="8"/><text class="map__label" x="14" y="4">CABINS</text><text class="mark__note" x="14" y="22">three, 1,240–1,940 ft</text></g>
+        <g class="mark" transform="translate(880,250)" tabindex="0" role="img" aria-label="CREEK. forty feet down a ravine"><rect class="mark__hit" x="-16" y="-16" width="150" height="42"/><rect class="map__tick" x="-4" y="-4" width="8" height="8"/><text class="map__label" x="14" y="4">CREEK</text><text class="mark__note" x="14" y="22">forty feet down a ravine</text></g>
+        <g class="mark" transform="translate(905,455)" tabindex="0" role="img" aria-label="LOOKOUT. the whole valley, on a clear day"><rect class="mark__hit" x="-16" y="-16" width="150" height="42"/><rect class="map__tick" x="-4" y="-4" width="8" height="8"/><text class="map__label" x="14" y="4">LOOKOUT</text><text class="mark__note" x="14" y="22">the whole valley, on a clear day</text></g>
+        <g class="mark" transform="translate(215,568)" tabindex="0" role="img" aria-label="TRAIL. eleven miles, old paint blazes"><rect class="mark__hit" x="-16" y="-16" width="150" height="42"/><rect class="map__tick" x="-4" y="-4" width="8" height="8"/><text class="map__label" x="14" y="4">TRAIL</text><text class="mark__note" x="14" y="22">eleven miles, old paint blazes</text></g>
+        <g class="mark" transform="translate(600,148)" tabindex="0" role="img" aria-label="FIRE TOWER. locked since 1978"><rect class="mark__hit" x="-16" y="-16" width="150" height="42"/><rect class="map__tick map__tick--accent" x="-4" y="-4" width="8" height="8"/><text class="map__label map__label--accent" x="14" y="4">FIRE TOWER</text><text class="mark__note" x="14" y="22">locked since 1978</text></g>
+      </g>
+
+      <text class="map__edge" x="24" y="700">MOSSWOOD · SHEET 1 OF 1 · REDRAWN 1948</text>
+      <text class="map__edge map__edge--r" x="1176" y="700">36.1042° N · 84.2617° W</text>
+    </svg>
+  </figure>
+</section>
+
+<!-- ─── stories ─── -->
+<section class="stories" id="stories">
+  <h2 class="title" data-reveal>Stories from<br>the mountains.</h2>
+
+  <div class="stories__list">
+    <article class="story">
+      <h3 class="story__h">
+        <button type="button" class="story__toggle" aria-expanded="false" aria-controls="story-1">
+          <span class="story__name">The old road</span>
+          <span class="story__sign" aria-hidden="true"></span>
+        </button>
+      </h3>
+      <div class="story__panel" id="story-1">
+        <div class="story__inner">
+          <p>The county stopped grading it in 1974 and the maps quietly dropped it a few years after that. It still goes somewhere. Two miles up it forks, and the left fork is the one people mention.</p>
+          <p>Ask three people in town what stands at the end of the left fork and you will be told: a foundation, a church, and nothing at all. All three will be certain.</p>
+          <p class="story__by">Told by the man who sells firewood at the bottom of the mountain.</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <h3 class="story__h">
+        <button type="button" class="story__toggle" aria-expanded="false" aria-controls="story-2">
+          <span class="story__name">The fire tower</span>
+          <span class="story__sign" aria-hidden="true"></span>
+        </button>
+      </h3>
+      <div class="story__panel" id="story-2">
+        <div class="story__inner">
+          <p>It was staffed until 1978, then locked, then left. The stairs are sound for the first three flights and honest about it after that.</p>
+          <p>The logbook is still up there in a tin box, and people still sign it. Read far enough back and you will find the same handwriting on entries forty years apart, which is the sort of thing that has an ordinary explanation.</p>
+          <p class="story__by">From the ranger district records, and from everyone else.</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <h3 class="story__h">
+        <button type="button" class="story__toggle" aria-expanded="false" aria-controls="story-3">
+          <span class="story__name">The house in the pines</span>
+          <span class="story__sign" aria-hidden="true"></span>
+        </button>
+      </h3>
+      <div class="story__panel" id="story-3">
+        <div class="story__inner">
+          <p>Not one of ours. It stands about a mile past our western line, and it has stood empty long enough that the pines have grown up through the porch.</p>
+          <p>Hikers who pass it in daylight describe it the same way every time. The ones who pass it after dark describe a light in it, and they do not agree on which window.</p>
+          <p class="story__by">We do not walk guests out that way. You are welcome to ask why.</p>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ─── gallery ─── -->
+<section class="gallery" aria-label="From the property">
+  <figure class="g g--1" data-plate data-note="Cloud coming over the ridge, below the treeline">
+        <img src="images/mountains.jpg" alt="Cloud rolling over the ridge below the treeline." width="1280" height="854" loading="lazy" decoding="async"></figure>
+  <figure class="g g--2" data-plate data-note="The trestle · the line stopped running in 1974">
+        <img src="images/trestle.jpg" alt="An old timber trestle carrying a line nobody runs anymore." width="1472" height="1962" loading="lazy" decoding="async"></figure>
+  <figure class="g g--3" data-plate data-note="Katahdin, Maine — 1,972.0 miles">
+        <img src="images/trail-sign.jpg" alt="A trail sign in the fog. Katahdin, Maine — 1972.0 miles." width="1472" height="1436" loading="lazy" decoding="async"></figure>
+  <figure class="g g--4" data-plate data-note="Old growth · looking straight up">
+        <img src="images/canopy.jpg" alt="Looking straight up into fog and old growth." width="2000" height="1500" loading="lazy" decoding="async"></figure>
+  <figure class="g g--5" data-plate data-note="7:36 PM · split oak, stacked under every porch">
+        <img src="images/fire.jpg" alt="Firelight in a clearing." width="994" height="1500" loading="lazy" decoding="async"></figure>
+  <figure class="g g--6" data-plate data-note="The Pines · 1,240 ft · reached on foot">
+        <img src="images/pines.jpg" alt="Fog standing between spruce on a cut bank." width="1920" height="1250" loading="lazy" decoding="async"></figure>
+  <figure class="g g--7" data-plate data-note="The Ridge · 1,940 ft · above the fog most mornings">
+        <img src="images/ridge.jpg" alt="Standing timber under a ridge in cloud." width="1440" height="960" loading="lazy" decoding="async"></figure>
+  <figure class="g g--8" data-plate data-note="11:54 PM · nothing behind the third tree">
+        <img src="images/deep-forest.jpg" alt="Wet forest floor at last light." width="1470" height="980" loading="lazy" decoding="async"></figure>
+  <figure class="g g--9" data-plate data-note="11:48 AM · high after rain">
+        <img src="images/valley-river.jpg" alt="The river, high after rain." width="1472" height="1962" loading="lazy" decoding="async"></figure>
+  <figure class="g g--10" data-plate data-note="The porch · four in the afternoon, no sun">
+        <img src="images/cabin-night.jpg" alt="The porch of a cabin, seen from the treeline." width="1472" height="1104" loading="lazy" decoding="async"></figure>
+  <figure class="g g--11" data-plate data-note="The old logging road · past the second gate">
+        <img src="images/forest-road.jpg" alt="A trail dropping away into standing fog. The far end of it cannot be read." width="1470" height="980" loading="lazy" decoding="async"></figure>
+</section>
+
+<!-- ─── final ─── -->
+<section class="close">
+  <figure class="close__figure" data-parallax>
+    <img src="images/dawn.jpg" alt="First light coming through the trunks — the only warm thing for miles." width="1440" height="1176" loading="lazy" decoding="async">
+  </figure>
+  <div class="close__body">
+    <h2 class="close__title" data-reveal>Leave the<br>noise behind.</h2>
+    <p class="close__lede" data-reveal>Somewhere beyond the last road,<br>the forest is waiting.</p>
+    <a class="btn" href="#reserve" data-reveal>Book your stay <span class="link__arrow" aria-hidden="true">→</span></a>
+  </div>
+</section>
+
+<!-- ─── reserve ─── -->
+<section class="reserve" id="reserve">
+  <div class="reserve__head">
+    <h2 class="title" data-reveal>Hold a date.</h2>
+    <p class="reserve__note" data-reveal>Two-night minimum, year round. We answer by hand, usually the same evening — there is no automated confirmation and there is no front desk. Tell us when, and which cabin, and we will tell you whether it is standing empty.</p>
+  </div>
+
+  <form class="reserve__form" data-book novalidate>
+    <fieldset class="field field--cabins">
+      <legend class="field__label">Which cabin</legend>
+      <div class="picks">
+        <label class="pick">
+          <input type="radio" name="cabin" value="The Pines" data-rate="340" checked>
+          <span class="pick__body">
+            <span class="pick__name">The Pines</span>
+            <span class="pick__spec">Sleeps 2 · wood stove, no road access</span>
+            <span class="pick__rate"><b>$340</b> / night</span>
+          </span>
+        </label>
+        <label class="pick">
+          <input type="radio" name="cabin" value="The Ridge" data-rate="420">
+          <span class="pick__body">
+            <span class="pick__name">The Ridge</span>
+            <span class="pick__spec">Sleeps 4 · open hearth, 1,940 ft</span>
+            <span class="pick__rate"><b>$420</b> / night</span>
+          </span>
+        </label>
+        <label class="pick">
+          <input type="radio" name="cabin" value="The Creek House" data-rate="380">
+          <span class="pick__body">
+            <span class="pick__name">The Creek House</span>
+            <span class="pick__spec">Sleeps 2 · cedar tub, on the water</span>
+            <span class="pick__rate"><b>$380</b> / night</span>
+          </span>
+        </label>
+      </div>
+    </fieldset>
+
+    <div class="field-row">
+      <p class="field">
+        <label class="field__label" for="from">Arriving</label>
+        <input class="input" type="date" id="from" name="from" required data-from>
+        <span class="field__help" data-help-from></span>
+      </p>
+      <p class="field">
+        <label class="field__label" for="to">Leaving</label>
+        <input class="input" type="date" id="to" name="to" required data-to>
+        <span class="field__help" data-help-to></span>
+      </p>
+      <p class="field field--narrow">
+        <label class="field__label" for="guests">Guests</label>
+        <input class="input" type="number" id="guests" name="guests" min="1" max="4" step="1" value="2" required data-guests>
+        <span class="field__help" data-help-guests></span>
+      </p>
+    </div>
+
+    <div class="field-row">
+      <p class="field">
+        <label class="field__label" for="name">Name</label>
+        <input class="input" type="text" id="name" name="name" autocomplete="name" required data-name>
+        <span class="field__help" data-help-name></span>
+      </p>
+      <p class="field">
+        <label class="field__label" for="email">Email</label>
+        <input class="input" type="email" id="email" name="email" autocomplete="email" required data-email>
+        <span class="field__help" data-help-email></span>
+      </p>
+    </div>
+
+    <p class="field">
+      <label class="field__label" for="notes">Anything we should know</label>
+      <textarea class="input input--area" id="notes" name="notes" rows="3" data-notes placeholder="Arriving late, bringing a dog, first time up here — anything."></textarea>
+      <span class="field__help">Optional. The last twelve miles are unpaved.</span>
+    </p>
+
+    <div class="slip" data-slip>
+      <dl class="slip__rows">
+        <div class="slip__row"><dt>Cabin</dt><dd data-slip-cabin>The Pines</dd></div>
+        <div class="slip__row"><dt>Nights</dt><dd data-slip-nights>—</dd></div>
+        <div class="slip__row"><dt>Dates</dt><dd data-slip-dates>Not chosen yet</dd></div>
+        <div class="slip__row slip__row--total"><dt>Estimate</dt><dd data-slip-total>—</dd></div>
+      </dl>
+      <p class="slip__fine">Nothing is charged here. This sends a request; we reply with a hold and a way to pay.</p>
+    </div>
+
+    <button class="btn btn--solid" type="submit" data-book-submit>Request these dates <span class="link__arrow" aria-hidden="true">→</span></button>
+  </form>
+
+  <div class="done" data-done hidden>
+    <h3 class="done__title">That is with us.</h3>
+    <p class="done__body" data-done-body></p>
+    <p class="done__actions">
+      <a class="btn" href="#" data-done-mail>Send it by email <span class="link__arrow" aria-hidden="true">→</span></a>
+      <button class="link" type="button" data-done-edit>Change something</button>
+    </p>
+  </div>
+</section>
+
+<!-- ─── footer · Ft4 colophon ─── -->
+<footer class="colophon">
+  <p class="colophon__line">
+    <strong>Mosswood Retreat.</strong> Three cabins on four hundred and ten acres, Appalachian Mountains, 36.1042° N 84.2617° W. Two-night minimum, year round. The last twelve miles are unpaved; high clearance advised November through March. No cell service past the gate — there is a landline in every cabin and it works. Check in by daylight, please. Photographs by the people who stay here. © 2026.
+  </p>
+  <p class="colophon__meta">
+    <a href="mailto:stay@mosswood.example">stay@mosswood.example</a>
+    <a href="tel:+18655550142">+1 865 555 0142</a>
+    <span>Built on Cherokee land.</span>
+  </p>
+</footer>
+
+<dialog class="viewer" data-viewer aria-label="Photograph">
+  <figure class="viewer__frame">
+    <img class="viewer__img" data-viewer-img alt="">
+    <figcaption class="viewer__meta">
+      <span data-viewer-note></span>
+      <span class="viewer__count" data-viewer-count></span>
+    </figcaption>
+  </figure>
+  <button class="viewer__nav viewer__nav--prev" type="button" data-viewer-prev aria-label="Previous photograph"><span aria-hidden="true">←</span></button>
+  <button class="viewer__nav viewer__nav--next" type="button" data-viewer-next aria-label="Next photograph"><span aria-hidden="true">→</span></button>
+  <button class="viewer__close" type="button" data-viewer-close aria-label="Close">Close</button>
+</dialog>
+
+<div class="cursor" data-cursor aria-hidden="true">
+  <span class="cursor__ring"></span>
+  <span class="cursor__dot"></span>
+  <span class="cursor__word" data-cursor-word></span>
+</div>
+
+<script src="script.js" defer></script>
+</body>
+</html>

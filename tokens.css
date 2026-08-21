@@ -1,0 +1,135 @@
+/* Design tokens — Mosswood Retreat
+ *
+ * Every colour, face, step and duration used anywhere on the site is declared
+ * here. Nothing downstream is allowed to invent a value: if a rule needs
+ * something that is not in this file, it gets added here first and referenced
+ * by name. That is the whole reason the page holds together.
+ */
+
+:root {
+  /* ---- surfaces (brief-supplied hex, converted to OKLCH) ---- */
+  --color-paper:      oklch(15.6% 0.0053 145);   /* #0B0D0B  forest floor    */
+  --color-paper-2:    oklch(19.0% 0.0086 153);   /* #111512  one step up     */
+  --color-paper-3:    oklch(22.6% 0.0105 133);   /* #1A1D18  raised panel    */
+  --color-bark:       oklch(26.9% 0.0133  88);   /* #29261F  wet dark wood   */
+
+  /* ---- lines ---- */
+  --color-rule:       oklch(30.0% 0.0110 100);
+  --color-rule-2:     oklch(24.0% 0.0090 118);
+  --color-rule-over:  oklch(62.0% 0.0150  84 / 0.28);  /* hairline over photography */
+
+  /* ---- text ---- */
+  --color-ink:        oklch(85.9% 0.0201  87);   /* #D6D0C2  warm off-white  */
+  --color-ink-2:      oklch(72.0% 0.0190  85);   /* secondary prose          */
+  --color-muted:      oklch(62.0% 0.0190  82);   /* labels, captions         */
+  --color-stone:      oklch(54.8% 0.0201  81);   /* #777064 — non-text only  */
+
+  /* ---- light ---- */
+  --color-accent:      oklch(74.0% 0.1250 72);   /* candlelight amber        */
+  --color-accent-deep: oklch(51.0% 0.0900 62);   /* lamp oil, cooled         */
+  --color-accent-ink:  oklch(15.6% 0.0053 145);  /* text on an accent fill   */
+  --color-focus:       oklch(76.0% 0.1900 74);
+  --color-wash:        oklch(74.0% 0.1250 72 / 0.08);   /* a hand passing over a row */
+  --color-glass:       oklch(19.0% 0.0086 153 / 0.72);  /* the cursor, over anything */
+
+  /* ---- scrims: photography is never left to fend for itself ---- */
+  --scrim-top:      oklch(9% 0.006 145 / 0.72);
+  --scrim-top-mid:  oklch(9% 0.006 145 / 0.28);
+  --scrim-bottom:   oklch(9% 0.006 145 / 0.92);
+  --scrim-flat:     oklch(9% 0.006 145 / 0.42);
+  --scrim-mid:      oklch(9% 0.006 145 / 0.64);
+  --scrim-void:     oklch(9% 0.006 145 / 1);
+  --scrim-sheet:    oklch(11% 0.006 145 / 1);
+
+  /* ---- plates: what a fold looks like before its photograph arrives ---- */
+  --plate-a:        oklch(13% 0.007 150);
+  --plate-b:        oklch(20% 0.010 120);
+
+  /* ---- fog: the whole site sits inside weather ---- */
+  --fog-near:       oklch(78% 0.010 150 / 0.11);   /* haze that lifts off a photograph */
+  --fog-far:        oklch(70% 0.008 150 / 0.06);
+  --fog-page:       oklch(72% 0.009 150 / 0.05);   /* the layer over everything */
+
+  /* ---- the grade: one film stock for a set of photographs that weren't shot together ---- */
+  --grade: saturate(0.62) contrast(1.08) brightness(0.78) sepia(0.16) hue-rotate(-6deg);
+  --grade-cold: saturate(0.30) contrast(1.14) brightness(0.62) sepia(0.34) hue-rotate(-16deg);
+  --grade-warm: saturate(0.74) contrast(1.05) brightness(0.86) sepia(0.2) hue-rotate(-8deg);
+  /* what a plate looks like when you lean in on it */
+  --grade-lift: saturate(0.92) contrast(1.02) brightness(1.04) sepia(0.06) hue-rotate(-3deg);
+
+  /* alpha stencils for the fog mask — not palette, never painted */
+  --mask-clear: oklch(0% 0 0 / 0);
+  --mask-half:  oklch(0% 0 0 / 0.5);
+  --mask-solid: oklch(0% 0 0 / 1);
+
+  /* ---- type ----
+     Display is Fraunces run wonky: SOFT 60 rounds the terminals, WONK 1 swaps in
+     the odd alternates, opsz 144 opens the contrast. In caps it stops reading as
+     a book serif and starts reading as a routed wooden sign — park service,
+     roadside diner, the cover of somebody's field journal.
+     Body is Spectral: a book serif, not a UI sans. Nothing here should feel typed
+     into a form. Space Mono carries the field notation. */
+  --font-display:  "Fraunces", "Iowan Old Style", Palatino, serif;
+  --font-body:     "Spectral", "Iowan Old Style", Georgia, serif;
+  --font-outlier:  "Space Mono", ui-monospace, "SFMono-Regular", monospace;
+
+  --wonk-display: "opsz" 144, "SOFT" 60, "WONK" 1;
+  --wonk-title:   "opsz" 96,  "SOFT" 48, "WONK" 1;
+
+  --text-xs:      0.75rem;
+  --text-sm:      0.8125rem;
+  --text-base:    1rem;
+  --text-md:      1.125rem;
+  --text-lg:      1.375rem;
+  --text-xl:      1.75rem;
+  --text-2xl:     2.1875rem;
+  --text-3xl:     2.75rem;
+  --text-4xl:     3.4375rem;
+  --text-display:   clamp(2.75rem, 5vw + 1rem, 5.25rem);
+  --text-display-s: clamp(2.125rem, 3.4vw + 0.9rem, 3.75rem);
+
+  --lh-display: 1.04;
+  --lh-title:   1.12;
+  --lh-body:    1.62;
+
+  --track-caps:  0.16em;
+  --track-label: 0.22em;
+
+  /* ---- space (4 pt) ---- */
+  --space-3xs: 0.125rem;
+  --space-2xs: 0.25rem;
+  --space-xs:  0.5rem;
+  --space-sm:  0.75rem;
+  --space-md:  1rem;
+  --space-lg:  1.5rem;
+  --space-xl:  2.5rem;
+  --space-2xl: 4rem;
+  --space-3xl: 6rem;
+  --space-4xl: 9rem;
+  --space-5xl: 13rem;
+
+  --gutter: clamp(1.25rem, 5vw, 5.5rem);
+  --measure: 62ch;
+
+  /* ---- lines, radii ---- */
+  --rule-hair: 1px;
+  --radius-none: 0;
+  --radius-sm: 2px;
+
+  /* ---- motion: everything here is slow on purpose ---- */
+  --ease-out:    cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in:     cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 140ms;
+  --dur-short: 260ms;
+  --dur-long:  480ms;
+  --dur-reveal: 1200ms;
+
+  /* ---- depth ---- */
+  --z-base: 1;
+  --z-raised: 10;
+  --z-veil: 190;
+  --z-sticky: 200;
+  --z-sticky-nav: 300;
+  --z-modal: 400;
+}
