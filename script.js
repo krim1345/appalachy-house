@@ -60,6 +60,8 @@
   var heroBodies = document.querySelectorAll('[data-hero-body]');
   var drifters = document.querySelectorAll('[data-parallax]');
   var topbar = document.querySelector('[data-nav]');
+  var groveL = document.querySelector('[data-grove-l]');
+  var groveR = document.querySelector('[data-grove-r]');
   var DRIFT = 46;   // px of lag, top of viewport to bottom
   var ticking = false;
   var vh = window.innerHeight;
@@ -106,6 +108,13 @@
       // -0.5 above the fold … +0.5 below it
       var t = (box.top + box.height / 2 - vh / 2) / (vh + box.height);
       img.style.transform = 'translate3d(0,' + (t * DRIFT).toFixed(2) + 'px,0) scale(1.09)';
+    }
+
+    // the treeline drifts on a long sine rather than a straight offset, so it
+    // never runs out over a page this tall — you just keep passing trunks
+    if (groveL) {
+      groveL.style.setProperty('--gy-l', (Math.sin(y / 2100) * 34).toFixed(1) + 'px');
+      groveR.style.setProperty('--gy-r', (Math.sin(y / 1600 + 2.1) * 26).toFixed(1) + 'px');
     }
 
     lastY = y;

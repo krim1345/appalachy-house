@@ -1,5 +1,11 @@
 # Mosswood Retreat
 
+### ▶ **[Open the site — krim1345.github.io/appalachy-house](https://krim1345.github.io/appalachy-house/)**
+
+Anyone can open that link. No account, no login, nothing to install.
+
+[![Mosswood Retreat](docs/hero.jpg)](https://krim1345.github.io/appalachy-house/)
+
 A landing page for a private retreat in the Appalachian mountains — three
 cabins, four hundred acres, and no road past the gate.
 
@@ -8,8 +14,29 @@ remote second, and slightly uneasy third, without ever using a single horror
 device. Everything that does that work is photography, typography, spacing and
 weather.
 
-**Live:** _(GitHub Pages)_ · **Stack:** plain HTML, CSS and JavaScript. No
-framework, no build step, no dependencies at runtime.
+Plain HTML, CSS and JavaScript. No framework, no build step, nothing to install
+at runtime.
+
+---
+
+## Look around
+
+|  |  |
+| --- | --- |
+| [![The cabins](docs/cabins.jpg)](https://krim1345.github.io/appalachy-house/#stay) | [![The survey](docs/survey.jpg)](https://krim1345.github.io/appalachy-house/#land) |
+| **The cabins.** Drawn trunks frame every fold, so the page reads as a clearing you are standing in rather than a screen you are looking at. | **The land.** Not an image — a hand-drawn survey in inline SVG. The five marked points answer when you touch them. |
+| [![The viewer](docs/viewer.jpg)](https://krim1345.github.io/appalachy-house/) | [![Holding a date](docs/reserve.jpg)](https://krim1345.github.io/appalachy-house/#reserve) |
+| **Every photograph opens.** Hover a plate and the weather lifts off it; click and it opens full size, ← → through all twenty, Esc to put it back. | **Holding a date.** Cabin, dates, two-night minimum, capacity, running total — validated live, no backend. |
+
+### Worth trying
+
+- **Move the mouse across the hero.** The fog opens where your hand is and
+  closes back in a couple of seconds behind it.
+- **Press `SOUND` in the header.** Wind, water, a low drone and one piece of
+  timber moving somewhere off to the side — all generated in the browser, no
+  audio files. The mix follows the scroll.
+- **Click any photograph.** Twenty of them, all openable, all keyboard reachable.
+- **Open `THE LAND`** and hover the markers on the survey.
 
 ---
 
@@ -33,6 +60,7 @@ styles.css          layout and behaviour
 script.js           ~650 lines: scroll, fog, viewer, sound, booking
 images/             the photographs, plus _source/ originals
 images/README.md    what each photograph is, how the grade works, how to reshoot
+docs/               screenshots used by this README
 tools/serve.js      static dev server
 tools/resample.js   the photograph pipeline (needs `npm i sharp`)
 ```
@@ -54,6 +82,12 @@ two places: the coordinates, and the lettering on the survey map.
 through one CSS filter stack with three variants — default, warm for the frames
 where the light is the subject, and one cold pass for the single frame that was
 shot on a blue day. Change the tokens and every plate on the site moves at once.
+
+**The treeline.** Two drawn trunks down each edge of the window, held far
+enough out that no line of type ever runs into them. Almost the colour of the
+paper, so on the writing sections they are barely there — it is over the
+photographs that they do their work. They drift on a long sine as you scroll,
+so you pass them the way you pass real ones.
 
 **Motion.** Slow enough that you should never catch it happening. `transform`
 and `opacity` only, three named easings, and a `prefers-reduced-motion`

@@ -42,14 +42,19 @@
   --scrim-sheet:    oklch(11% 0.006 145 / 1);
 
   /* ---- plates: what a fold looks like before its photograph arrives ---- */
+  /* ---- the treeline you are standing inside ---- */
+  --trunk-near:     oklch(7.5% 0.006 148 / 0.82);
+  --trunk-far:      oklch(11%  0.008 150 / 0.5);
+  --trunk-edge:     oklch(7%   0.006 148 / 0.5);
+
   --plate-a:        oklch(13% 0.007 150);
   --plate-b:        oklch(20% 0.010 120);
 
   /* ---- fog ----
      Held deliberately thin. The photographs already have real weather in them;
      this only has to suggest that the air between you and them is not clear. */
-  --fog-near:       oklch(78% 0.010 150 / 0.055);  /* haze on the top edge of a plate */
-  --fog-far:        oklch(70% 0.008 150 / 0.03);
+  --fog-near:       oklch(78% 0.010 150 / 0.075);  /* haze on the top edge of a plate */
+  --fog-far:        oklch(70% 0.008 150 / 0.042);
 
   /* ---- the grade: one film stock for a set of photographs that weren't shot together ---- */
   --grade: saturate(0.62) contrast(1.08) brightness(0.78) sepia(0.16) hue-rotate(-6deg);
@@ -129,6 +134,7 @@
   /* ---- depth ---- */
   --z-base: 1;
   --z-raised: 10;
+  --z-grove: 150;
   --z-sticky: 200;
   --z-sticky-nav: 300;
   --z-modal: 400;
