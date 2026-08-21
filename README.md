@@ -118,7 +118,7 @@ the choice is remembered.
 two-night minimum, holds guests to the cabin's capacity and totals the stay,
 then composes the request and hands it to the visitor's own mail client.
 Nothing is stored and nothing is charged. Point the submit handler in
-`script.js` (section 9) at a real endpoint when there is one.
+`script.js` (section 8) at a real endpoint when there is one.
 
 **Copy and rates are placeholder.** The property, the stories, the coordinates,
 the phone number and the nightly rates are all written for the design. Replace

@@ -345,6 +345,8 @@ img[src$="trestle.jpg"]      { object-position: 52% 46%; }
    Hover and the weather comes off it, the grade lifts a stop, and the note
    from the back of the print slides in. Click and it opens at full size. */
 
+/* the native cursor carries this now: zoom-in says "this opens" without a
+   single frame of JavaScript */
 [data-plate] { cursor: zoom-in; }
 [data-plate] img {
   /* filter changes re-raster the whole photograph, so this stays brief */
@@ -1238,8 +1240,6 @@ html:not(.js) [data-reveal] { opacity: 1; transform: none; }
   .fog--near { -webkit-mask-image: none; mask-image: none; }
   [data-plate] img { transition: filter 150ms linear; }
   [data-plate]:hover img { transform: none; }
-  .cursor { display: none !important; }
-  html, body { cursor: auto !important; }
   .sound__bars i { animation: none !important; }
 }
 
@@ -1341,96 +1341,6 @@ html:not(.js) [data-reveal] { opacity: 1; transform: none; }
   .viewer__meta { justify-content: flex-start; }
 }
 
-
-/* ───────────────────────── the cursor ─────────────────────────
-   A ring that runs a beat behind the hand and a dot that does not. Over a
-   plate the ring opens up and says what happens if you press. Fine pointers
-   only — touch keeps its own conventions, and reduced-motion gets the arrow back. */
-
-.cursor { display: none; }
-
-@media (hover: hover) and (pointer: fine) {
-  html.has-cursor,
-  html.has-cursor body,
-  html.has-cursor a,
-  html.has-cursor button,
-  html.has-cursor [data-plate],
-  html.has-cursor label { cursor: none; }
-  html.has-cursor input,
-  html.has-cursor textarea { cursor: none; }
-
-  .cursor {
-    display: block;
-    position: fixed;
-    top: 0; left: 0;
-    z-index: var(--z-tooltip, 600);
-    pointer-events: none;
-    opacity: 0;
-    transition: opacity var(--dur-short) var(--ease-out);
-  }
-  .cursor.is-live { opacity: 1; }
-
-  .cursor__ring,
-  .cursor__dot,
-  .cursor__word {
-    position: absolute;
-    top: 0; left: 0;
-    display: block;
-    will-change: transform;
-  }
-  .cursor__ring {
-    width: 30px; height: 30px;
-    margin: -15px 0 0 -15px;
-    border: var(--rule-hair) solid var(--color-ink-2);
-    border-radius: 50%;
-    transition: width var(--dur-long) var(--ease-out),
-                height var(--dur-long) var(--ease-out),
-                margin var(--dur-long) var(--ease-out),
-                border-color var(--dur-short) var(--ease-out),
-                background-color var(--dur-short) var(--ease-out);
-  }
-  .cursor__dot {
-    width: 4px; height: 4px;
-    margin: -2px 0 0 -2px;
-    border-radius: 50%;
-    background: var(--color-ink);
-  }
-  .cursor__word {
-    margin: -0.5em 0 0 0;
-    width: 8rem;
-    text-align: center;
-    transform: translateX(-4rem);
-    font-family: var(--font-body);
-    font-size: 0.625rem;
-    letter-spacing: var(--track-label);
-    text-transform: uppercase;
-    color: var(--color-accent-ink);
-    opacity: 0;
-    transition: opacity var(--dur-short) var(--ease-out);
-  }
-
-  /* over a plate the ring opens and takes the accent */
-  .cursor.is-open .cursor__ring {
-    width: 78px; height: 78px;
-    margin: -39px 0 0 -39px;
-    border-color: var(--color-accent);
-    background: var(--color-accent);
-  }
-  .cursor.is-open .cursor__dot { opacity: 0; }
-  .cursor.is-open .cursor__word { opacity: 1; }
-
-  /* over anything you press, it closes down onto the dot */
-  .cursor.is-tap .cursor__ring {
-    width: 14px; height: 14px;
-    margin: -7px 0 0 -7px;
-    border-color: var(--color-accent);
-  }
-  /* over running text it gets out of the way */
-  .cursor.is-text .cursor__ring { width: 2px; height: 22px; margin: -11px 0 0 -1px; border-radius: 0; }
-  .cursor.is-text .cursor__dot { opacity: 0; }
-
-  .cursor.is-down .cursor__ring { width: 20px; height: 20px; margin: -10px 0 0 -10px; }
-}
 
 /* ───────────────────────── sound ─────────────────────────
    Never autoplays. Four bars that are flat until you switch it on, then move

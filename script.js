@@ -191,7 +191,7 @@
 
   if (fine.matches) window.addEventListener('pointermove', onPointer, { passive: true });
 
-  /* ── 6 · the viewer ──
+  /* ── 4 · the viewer ──
      Every plate on the page opens at the size it was scanned. The page shows
      you crops; this is where the photographs are actually legible. */
 
@@ -266,7 +266,7 @@
     });
   }
 
-  /* ── 4 · stories ── */
+  /* ── 5 · stories ── */
 
   Array.prototype.forEach.call(document.querySelectorAll('.story__toggle'), function (btn) {
     var panel = document.getElementById(btn.getAttribute('aria-controls'));
@@ -278,7 +278,7 @@
     });
   });
 
-  /* ── 5 · the mobile sheet ── */
+  /* ── 6 · the mobile sheet ── */
 
   var toggle = document.querySelector('[data-sheet-toggle]');
   var sheet = document.querySelector('[data-sheet]');
@@ -324,59 +324,7 @@
     });
   }
 
-  /* ── 7 · the cursor ──
-     A ring a beat behind the hand, a dot exactly on it. The ring is the mood;
-     the dot is the precision, so nothing gets harder to click. */
-
-  var cursorEl = document.querySelector('[data-cursor]');
-
-  if (cursorEl && fine.matches && !calm.matches) {
-    root.classList.add('has-cursor');
-    var ring = cursorEl.querySelector('.cursor__ring');
-    var dot = cursorEl.querySelector('.cursor__dot');
-    var word = cursorEl.querySelector('[data-cursor-word]');
-    var cx = -100, cy = -100, rx = -100, ry = -100, curRunning = false, state = '';
-
-    var setState = function (el) {
-      // pointer events can land on the document itself; only elements have closest()
-      if (!el || typeof el.closest !== 'function') return;
-      var next = '';
-      var label = '';
-      if (el.closest('[data-plate]')) { next = 'is-open'; label = 'Open'; }
-      else if (el.closest('input:not([type="radio"]):not([type="checkbox"]), textarea')) next = 'is-text';
-      else if (el.closest('a, button, label, summary, .mark')) next = 'is-tap';
-      if (next === state) return;
-      cursorEl.classList.remove('is-open', 'is-tap', 'is-text');
-      if (next) cursorEl.classList.add(next);
-      if (label) word.textContent = label;
-      state = next;
-    };
-
-    var curFrame = function () {
-      rx += (cx - rx) * 0.19;
-      ry += (cy - ry) * 0.19;
-      ring.style.transform = 'translate3d(' + rx.toFixed(1) + 'px,' + ry.toFixed(1) + 'px,0)';
-      word.style.transform = 'translate3d(' + (rx - 64).toFixed(1) + 'px,' + ry.toFixed(1) + 'px,0)';
-      dot.style.transform = 'translate3d(' + cx + 'px,' + cy + 'px,0)';
-      if (Math.abs(cx - rx) < 0.2 && Math.abs(cy - ry) < 0.2) { curRunning = false; return; }
-      window.requestAnimationFrame(curFrame);
-    };
-
-    document.addEventListener('pointermove', function (e) {
-      if (e.pointerType !== 'mouse') return;
-      cx = e.clientX; cy = e.clientY;
-      if (!cursorEl.classList.contains('is-live')) cursorEl.classList.add('is-live');
-      setState(e.target);
-      if (!curRunning) { curRunning = true; window.requestAnimationFrame(curFrame); }
-    }, { passive: true });
-
-    document.addEventListener('pointerdown', function () { cursorEl.classList.add('is-down'); }, { passive: true });
-    document.addEventListener('pointerup', function () { cursorEl.classList.remove('is-down'); }, { passive: true });
-    document.addEventListener('mouseleave', function () { cursorEl.classList.remove('is-live'); });
-    document.addEventListener('mouseenter', function () { cursorEl.classList.add('is-live'); });
-  }
-
-  /* ── 8 · the bed ──
+  /* ── 7 · the bed ──
      Nothing is downloaded and nothing autoplays. Four layers built from noise
      and three low oscillators: wind in the canopy, water, a drone underneath
      it all, and — every minute or so — one piece of timber moving somewhere
@@ -550,7 +498,7 @@
     }
   }
 
-  /* ── 9 · holding a date ──
+  /* ── 8 · holding a date ──
      Client-side only: this composes a request and hands it to the guest's own
      mail client. Nothing is charged and nothing is stored. Point the submit at
      a real endpoint when there is one. */
